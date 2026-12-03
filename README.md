@@ -1,30 +1,42 @@
 # ✈️ Airline CEO
 
-**Run your own airline anywhere in the world, any year from 1946 to 2026 — right in your browser.**
+**Run your own airline anywhere in the world, any year from 1990 to 2026 — 5 game years free, right in your browser.**
 
-[![Play now](https://img.shields.io/badge/▶_Play_now-free_in_your_browser-1f6f8b?style=for-the-badge)](https://utuhhhh.github.io/airline-ceo-play/)
+[![Play the free demo](https://img.shields.io/badge/▶_Play_the_free_demo-in_your_browser-1f6f8b?style=for-the-badge)](https://utuhhhh.github.io/airline-ceo-play/demo/)
 ![No install](https://img.shields.io/badge/no_install-one_HTML_file-555?style=for-the-badge)
 
-*This page describes release **v0.9.20** (22 Nov 2026).* No account needed; saves stay in your own browser.
+🎮 **[Play the free demo](https://utuhhhh.github.io/airline-ceo-play/demo/)** — the full game, starting in 1990 or later, that stops after 5 game years. The older full game (v0.9.20, no longer updated) stays at [utuhhhh.github.io/airline-ceo-play](https://utuhhhh.github.io/airline-ceo-play/).
 
-Start a new airline or rescue a failing one, then grow it against hundreds of fictional rivals in a living market. The jet age, oil shocks, deregulation, open skies, the low-cost boom and the pandemic all arrive on time.
+*This page describes release **v0.9.21** (3 Dec 2026).* No account needed; saves stay in your own browser.
+
+Start a new airline or rescue a failing one, then grow it against hundreds of fictional rivals in a living market. Open skies, the low-cost boom, the 2001 and 2008 downturns and the pandemic all arrive on time. Each new game starts from a big city somewhere in the world with a made-up airline name, or pick your own.
 
 ## At a glance
 | 🌍 **2,222** airports | 🏙️ **1,822** cities | ✈️ **123** aircraft · 35 makers | 🏢 **~320** rival airlines |
 |:---:|:---:|:---:|:---:|
-| 📅 **1946–2026** everywhere | 📰 **1,386** real events | 🎯 **11** scenarios | 💱 **190+** currencies |
+| 📅 **1990–2026** in the demo (1946 on Steam) | 📰 **1,386** real events | 🎯 **10** scenarios in the demo | 💱 **190+** currencies |
 
 Every country and territory has at least one airport. Rival airlines are fictional, and you choose how many: few, normal or many.
 
 ## How you play
-- 🛫 **Start your way** — found an airline (custom or quick start), take over a struggling one for $1, or play a scenario with a goal and a deadline. Get certified before the first ticket, or skip it.
+- 🛫 **Start your way** — found an airline (custom or quick start), take over a struggling one for $1, or play a scenario with a goal and a deadline.
 - 🗺️ **Find routes** — every destination ranked by what a daily flight would earn, with travellers, rivals and room to grow.
 - 🕐 **Set your times** — recommended departure times with reasons, a week view you can drag, slot limits by the runways an airport had that year; rivals give way when you hold a slot.
-- ✈️ **Grow the fleet** — buy or lease, new or used, from the DC-3 to the A350; fit the cabin class by class (seats, screens, Wi-Fi, lighting) and paint it in your colours.
-- 💵 **Price and sell** — fares per class (government tariffs before deregulation), bag and seat fees, catering, ground services, marketing, partner airlines, charter contracts, belly cargo and government-subsidised routes.
+- ✈️ **Grow the fleet** — buy or lease, new or used, from turboprops to the A350; fit the cabin class by class (seats, screens, Wi-Fi, lighting) and paint it in your colours.
+- 💵 **Price and sell** — fares per class (set by governments where they still were), bag and seat fees, catering, ground services, marketing, partner airlines and belly cargo.
 - 👩‍✈️ **Lead people** — pilots, cabin crew and engineers, pay and union claims, advisers on every page, a board that can fire you.
 - 🏦 **Run the money** — loans, income tax, income statement, balance sheet and cash flow; three months without cash and it's over.
 - ⚠️ **Live with the world** — oil shocks, recessions, wars and closed airspace ask you to choose a response; weather, accidents at real rates, festivals and seasons; rivals announce their moves, grow and go bust, and new ones are founded.
+- 🏁 **Five years, then your story** — the demo stops after 5 game years with a summary of your airline, a link to follow the game, and the 🪳 button to tell us what you think.
+
+## Screenshots
+<img src="docs/screenshots/01-home.png" width="720" alt="Home: a 2019 airline from Copenhagen, live map and this week's numbers">
+
+<img src="docs/screenshots/02-find-routes.png" width="720" alt="Find routes: new destinations ranked by what a daily flight would earn">
+
+<img src="docs/screenshots/05-finances.png" width="720" alt="Finances overview: profit, costs against rivals and how long cash lasts">
+
+More: [Timetable](docs/screenshots/03-timetable.png) · [Comparing aircraft in 1995](docs/screenshots/04-compare-aircraft-1995.png) · [Your routes](docs/screenshots/06-your-routes.png)
 
 ## Why it feels real
 - **Passengers choose** every week between business, leisure and budget trips — fares, times, frequency, connections, trains, the next airport, or staying home.
@@ -35,27 +47,29 @@ Every country and territory has at least one airport. Rival airlines are fiction
 ## Technical specs
 | | |
 |---|---|
-| Delivery | **One HTML file** (~3.2 MB), no server, no install; the internet is used only for the map library |
+| Delivery | **One HTML file** (~3.3 MB, a 2.2 MB download), no server, no install; the internet is used only for the map |
 | Code | ~48,000 lines of plain JavaScript, no frameworks; the simulation runs in a background thread so the screen never freezes |
-| Speed (MacBook Air) | new game ~15 s · a game month ~9–12 s in 2019, ~1 s in the 1960s |
-| Memory | ~400 MB of game data for the whole 2019 world; the browser tab peaks around 1.3–1.5 GB |
-| Saves | in the browser, 5 named slots, compressed |
-| Works on | any recent desktop browser (Chrome, Edge, Firefox, Safari); 8 GB RAM recommended |
+| Speed (recent Mac) | new game about a minute · a game month ~10 s with a small airline, ~17 s with 40 aircraft |
+| Memory | the browser tab peaks around 1.1–1.7 GB while a game starts, then settles near 1 GB |
+| Saves | in the browser, 5 named slots, compressed; demo saves are kept apart from the full game's |
+| Works on | **best on a recent laptop or desktop** (8 GB memory, Chrome or Edge); Firefox and Safari work too; older laptops work but are slow; phones get a "best on a computer" notice |
 
 The same game always gives the same result (checked by an automated play test), and every text is in one file, ready for translation.
 
 ## Coming next
-- 🎮 **Steam 1.0** — the full game as a desktop version; this browser version stays as a free demo.
+- 🎮 **Steam 1.0** — the full game from 1946 as a desktop version; this browser version stays as a free demo.
 - ⚡ **Faster and lighter** — a 2019 game month under 5 seconds, and less memory.
+- 🛬 **Multi-stop flights** — one flight with a stop on the way, selling seats on each leg.
 - 📦 **Expansions after launch** — Cargo (freighters and warehouses), Finance (going public, shareholders, dividends) and scenario packs.
 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 62 releases, latest <b>v0.9.20</b> (22 Nov 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 63 releases, latest <b>v0.9.21</b> (3 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v0.9.21** | 3 Dec 2026 | Free browser demo: start 1990–2026, 5 game years, honest Find routes, random big-city start, faster months, many fixes |
 | **v0.9.20** | 22 Nov 2026 | Links between pages, new Finances figures, friends' bug fixes |
 | **v0.9.19** | 18 Nov 2026 | Exact flight times, rebuilt pages, income tax, slots and era fares |
 | **v0.9.18** | 17 Nov 2026 | Your timetable, your times: new route-times editor, rivals give way, clearer screens |
