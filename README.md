@@ -7,7 +7,7 @@
 
 🎮 **[Play the free demo](https://utuhhhh.github.io/airline-ceo-play/demo/)** — the full game, starting in 1990 or later, that stops after 5 game years. The older full game (v0.9.20, no longer updated) stays at [utuhhhh.github.io/airline-ceo-play](https://utuhhhh.github.io/airline-ceo-play/).
 
-*This page describes release **v0.9.22** (4 Dec 2026).* No account needed; saves stay in your own browser.
+*This page describes release **v0.9.23** (8 Dec 2026).* No account needed; saves stay in your own browser.
 
 Start a new airline or rescue a failing one, then grow it against hundreds of fictional rivals in a living market. Open skies, the low-cost boom, the 2001 and 2008 downturns and the pandemic all arrive on time. Each new game starts from a big city somewhere in the world with a made-up airline name, or pick your own.
 
@@ -65,10 +65,11 @@ The same game always gives the same result (checked by an automated play test), 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 64 releases, latest <b>v0.9.22</b> (4 Dec 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 65 releases, latest <b>v0.9.23</b> (8 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v0.9.23** | 8 Dec 2026 | Demo: new bottom bar, clearer route finder, Europe in the 1990s, COVID years by country, and many fixes |
 | **v0.9.22** | 4 Dec 2026 | Demo: tutorial guide, more realistic trips abroad, rent and grounding fixes |
 | **v0.9.21** | 3 Dec 2026 | Free browser demo: start 1990–2026, 5 game years, honest Find routes, random big-city start, faster months, many fixes |
 | **v0.9.20** | 22 Nov 2026 | Links between pages, new Finances figures, friends' bug fixes |
