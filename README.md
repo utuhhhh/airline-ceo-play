@@ -5,14 +5,16 @@
 [![Play the free demo](https://img.shields.io/badge/▶_Play_the_free_demo-in_your_browser-1f6f8b?style=for-the-badge)](https://utuhhhh.github.io/airline-ceo-play/demo/)
 ![No install](https://img.shields.io/badge/no_install-one_HTML_file-555?style=for-the-badge)
 
-🎮 **[Play the free demo](https://utuhhhh.github.io/airline-ceo-play/demo/)** — the full game, starting in 1990 or later, that stops after 5 game years. The older full game (v0.9.20, no longer updated) stays at [utuhhhh.github.io/airline-ceo-play](https://utuhhhh.github.io/airline-ceo-play/).
+🎮 **[Play the free demo](https://utuhhhh.github.io/airline-ceo-play/demo/)** — the full game, starting in 1990 or later, that stops after 5 game years.
 
-*This page describes release **v0.9.23** (8 Dec 2026).* No account needed; saves stay in your own browser.
+🛫 **[The newest full game](https://utuhhhh.github.io/airline-ceo-play/)** — any start year from 1946, no time limit, updated with every change (so it can have rough edges).
+
+*This page describes release **v0.9.24** (15 Dec 2026).* No account needed; saves stay in your own browser.
 
 Start a new airline or rescue a failing one, then grow it against hundreds of fictional rivals in a living market. Open skies, the low-cost boom, the 2001 and 2008 downturns and the pandemic all arrive on time. Each new game starts from a big city somewhere in the world with a made-up airline name, or pick your own.
 
 ## At a glance
-| 🌍 **2,222** airports | 🏙️ **1,822** cities | ✈️ **123** aircraft · 35 makers | 🏢 **~320** rival airlines |
+| 🌍 **2,222** airports | 🏙️ **1,822** cities | ✈️ **123** aircraft · 35 makers | 🏢 **~330** rival airlines |
 |:---:|:---:|:---:|:---:|
 | 📅 **1990–2026** in the demo (1946 on Steam) | 📰 **1,386** real events | 🎯 **10** scenarios in the demo | 💱 **190+** currencies |
 
@@ -25,14 +27,21 @@ Every country and territory has at least one airport. Rival airlines are fiction
 - ✈️ **Grow the fleet** — buy or lease, new or used, from turboprops to the A350; fit the cabin class by class (seats, screens, Wi-Fi, lighting) and paint it in your colours.
 - 💵 **Price and sell** — fares per class (set by governments where they still were), bag and seat fees, catering, ground services, marketing, partner airlines and belly cargo.
 - 👩‍✈️ **Lead people** — pilots, cabin crew and engineers, pay and union claims, advisers on every page, a board that can fire you.
-- 🏦 **Run the money** — loans, income tax, income statement, balance sheet and cash flow; three months without cash and it's over.
+- 🏦 **Run the money** — loans with a rescue plan if you're in trouble, fuel supply contracts at your bases, income tax, income statement, balance sheet and cash flow; three months without cash and it's over.
 - ⚠️ **Live with the world** — oil shocks, recessions, wars and closed airspace ask you to choose a response; weather, accidents at real rates, festivals and seasons; rivals announce their moves, grow and go bust, and new ones are founded.
+- 🏆 **See how you rank** — a scorecard with seven ratings (profit, growth, network, service, punctuality, fleet, financial health) and an overall grade for you and every rival.
 - 🏁 **Five years, then your story** — the demo stops after 5 game years with a summary of your airline, a link to follow the game, and the 🪳 button to tell us what you think.
 
 ## Screenshots
+<img src="docs/screenshots/00-start-screen.png" width="720" alt="The start screen: found a new airline, take over a struggling one, or play a scenario">
+
 <img src="docs/screenshots/01-home.png" width="720" alt="Home: a 2019 airline from Copenhagen, live map and this week's numbers">
 
-<img src="docs/screenshots/02-find-routes.png" width="720" alt="Find routes: new destinations ranked by what a daily flight would earn">
+<img src="docs/screenshots/02-find-routes.png" width="720" alt="Find routes: new destinations ranked by what a daily flight would earn, with a map of room to grow">
+
+<img src="docs/screenshots/07-rivals.png" width="720" alt="Rivals and partners: every airline in the market with fleet, routes, passengers and health">
+
+<img src="docs/screenshots/08-scorecard.png" width="720" alt="Your scorecard: seven ratings from A to F and an overall grade against every airline flying">
 
 <img src="docs/screenshots/05-finances.png" width="720" alt="Finances overview: profit, costs against rivals and how long cash lasts">
 
@@ -65,10 +74,11 @@ The same game always gives the same result (checked by an automated play test), 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 65 releases, latest <b>v0.9.23</b> (8 Dec 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 66 releases, latest <b>v0.9.24</b> (15 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v0.9.24** | 15 Dec 2026 | Start any year from 1946, a new start screen, airline scorecard, and many new ways to run your airline |
 | **v0.9.23** | 8 Dec 2026 | Demo: new bottom bar, clearer route finder, Europe in the 1990s, COVID years by country, and many fixes |
 | **v0.9.22** | 4 Dec 2026 | Demo: tutorial guide, more realistic trips abroad, rent and grounding fixes |
 | **v0.9.21** | 3 Dec 2026 | Free browser demo: start 1990–2026, 5 game years, honest Find routes, random big-city start, faster months, many fixes |
