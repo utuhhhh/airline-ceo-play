@@ -35,7 +35,7 @@ Every country and territory has at least one airport. Rival airlines are fiction
 ## Screenshots
 <img src="docs/screenshots/00-start-screen.png" width="720" alt="The start screen: found a new airline, take over a struggling one, or play a scenario">
 
-<img src="docs/screenshots/01-home.png" width="720" alt="Home: a 2019 airline from Copenhagen, live map and this week's numbers">
+<img src="docs/screenshots/01-home.png" width="720" alt="Home: a 2019 low-cost airline from Frankfurt, live map and this week's numbers">
 
 <img src="docs/screenshots/02-find-routes.png" width="720" alt="Find routes: new destinations ranked by what a daily flight would earn, with a map of room to grow">
 
